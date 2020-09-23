@@ -5,4 +5,4 @@ Muitas pessoas não vão trabalhar de carro por conta dos estacionamentos caros 
 
 
 ## Diagrama de Classes
-![Diagrama de Classes](https://github.com/brunasg93/FBI/issues/1#issue-707636881)
+![DiagramaDeClasses](https://user-images.githubusercontent.com/69943471/94062397-fe478380-fdbc-11ea-950f-19f4f6b2d577.jpeg)
