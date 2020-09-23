@@ -7,17 +7,11 @@ Muitas pessoas não vão trabalhar de carro por conta dos estacionamentos caros 
 ## Menu
 
 [Diagrama de Classes](https://github.com/brunasg93/FBI/wiki/Diagrama-de-classes)
+
 [Diagrama de Estado](https://github.com/brunasg93/FBI/wiki/Diagrama-de-Estado)
 
+[Casos de Uso](https://github.com/brunasg93/FBI/wiki/Casos-de-Uso)
 
 
-
-
-## Diagrama de Atividade
-
-
-## Vídeo
-
-## Casos de Uso
 
 
