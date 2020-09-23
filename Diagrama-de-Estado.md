@@ -1,0 +1,1 @@
+![DiagramaDeEstado](https://user-images.githubusercontent.com/69943471/94062792-8c236e80-fdbd-11ea-9032-d5b1f7eb7332.jpeg)
