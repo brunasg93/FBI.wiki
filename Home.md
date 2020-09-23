@@ -7,7 +7,7 @@ Muitas pessoas não vão trabalhar de carro por conta dos estacionamentos caros 
 ## Menu
 
 [Diagrama de Classes](https://github.com/brunasg93/FBI/wiki/Diagrama-de-classes)
-
+[Diagrama de Estado](https://github.com/brunasg93/FBI/wiki/Diagrama-de-Estado)
 
 
 
@@ -20,4 +20,4 @@ Muitas pessoas não vão trabalhar de carro por conta dos estacionamentos caros 
 
 ## Casos de Uso
 
-![CasosDeUso](https://user-images.githubusercontent.com/69943471/94063753-f5f04800-fdbe-11ea-89f5-45ea79b07746.jpeg)
+
