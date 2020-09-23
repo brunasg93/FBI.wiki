@@ -5,9 +5,11 @@ Muitas pessoas não vão trabalhar de carro por conta dos estacionamentos caros 
 
 
 ## Diagrama de Classes
+
 ![DiagramaDeClasses](https://user-images.githubusercontent.com/69943471/94062397-fe478380-fdbc-11ea-950f-19f4f6b2d577.jpeg)
 
 ## Diagrama de Estado
+
 ![DiagramaDeEstado](https://user-images.githubusercontent.com/69943471/94062792-8c236e80-fdbd-11ea-9032-d5b1f7eb7332.jpeg)
 
 ## Diagrama de Atividade
@@ -15,4 +17,5 @@ Muitas pessoas não vão trabalhar de carro por conta dos estacionamentos caros 
 ## Vídeo
 
 ## Casos de Uso
+
 ![CasosDeUso](https://user-images.githubusercontent.com/69943471/94062951-c12fc100-fdbd-11ea-84ad-ab314e3fd949.jpeg)
