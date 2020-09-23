@@ -12,7 +12,7 @@ Muitas pessoas não vão trabalhar de carro por conta dos estacionamentos caros 
 
 [Diagrama de Atividade](https://github.com/brunasg93/FBI/wiki/Diagrama-de-Atividade)
 
-[Casos de Uso](https://github.com/brunasg93/FBI/wiki/Casos-de-Uso)
+[Diagrama Casos de Uso](https://github.com/brunasg93/FBI/wiki/Casos-de-Uso)
 
 
 
