@@ -9,3 +9,9 @@ Muitas pessoas não vão trabalhar de carro por conta dos estacionamentos caros 
 
 ## Diagrama de Estado
 ![DiagramaDeEstado](https://user-images.githubusercontent.com/69943471/94062792-8c236e80-fdbd-11ea-9032-d5b1f7eb7332.jpeg)
+
+## Diagrama de Atividade
+
+## Vídeo
+
+## Casos de Uso
