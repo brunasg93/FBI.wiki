@@ -1,1 +1,0 @@
-![FBI DiagramaDeClass](https://user-images.githubusercontent.com/45408379/92316547-25840f80-efcc-11ea-848d-4c3e4ac4e6b6.jpeg)
