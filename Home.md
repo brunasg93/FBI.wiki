@@ -14,6 +14,7 @@ Muitas pessoas não vão trabalhar de carro por conta dos estacionamentos caros 
 
 [Diagrama Casos de Uso](https://github.com/brunasg93/FBI/wiki/Casos-de-Uso)
 
+[Diagrama de Sequência](https://github.com/brunasg93/FBI/wiki/Diagrama-de-Sequ%C3%AAncia)
 
 
 
