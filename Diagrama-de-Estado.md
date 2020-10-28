@@ -1,1 +1,3 @@
-![DiagramaDeEstado](https://user-images.githubusercontent.com/69943471/94062792-8c236e80-fdbd-11ea-9032-d5b1f7eb7332.jpeg)
+![diagramaDeEstadoVeiculo](https://user-images.githubusercontent.com/69943471/97486706-9693d380-193a-11eb-8fa9-dfe6ffb98357.jpeg)
+
+![diagramaDeEstadoLocador](https://user-images.githubusercontent.com/69943471/97486726-9dbae180-193a-11eb-9ba1-60b28bc406da.jpeg)
