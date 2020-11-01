@@ -1,3 +1,6 @@
-![diagramaDeEstadoVeiculo](https://user-images.githubusercontent.com/69943471/97486706-9693d380-193a-11eb-8fa9-dfe6ffb98357.jpeg)
+#Diagrama de estado - veíciulo
+![diagramaDeEstado(veiculo)](https://user-images.githubusercontent.com/69943471/97818482-6e310f80-1c81-11eb-9e15-d1861e10d085.jpg)
 
-![diagramaDeEstadoLocador](https://user-images.githubusercontent.com/69943471/97486726-9dbae180-193a-11eb-9ba1-60b28bc406da.jpeg)
+
+#Diagram de estado - cliente
+![diagramaDeEstadoLocador](https://user-images.githubusercontent.com/69943471/97818489-75581d80-1c81-11eb-828d-140cfbc5fe37.jpeg)
