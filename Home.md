@@ -6,7 +6,7 @@ Muitas pessoas não vão trabalhar de carro por conta dos estacionamentos caros 
 
 ## Menu
 
-[Diagrama de Classes](https://github.com/brunasg93/FBI/wiki/Diagrama-de-classes)
+[Diagrama de Classe de Projeto](https://github.com/brunasg93/FBI/wiki/Diagrama-de-classes)
 
 [Diagrama de Estado](https://github.com/brunasg93/FBI/wiki/Diagrama-de-Estado)
 
@@ -15,6 +15,8 @@ Muitas pessoas não vão trabalhar de carro por conta dos estacionamentos caros 
 [Diagrama Casos de Uso](https://github.com/brunasg93/FBI/wiki/Casos-de-Uso)
 
 [Diagrama de Sequência](https://github.com/brunasg93/FBI/wiki/Diagrama-de-Sequ%C3%AAncia)
+
+[Diagrama de Classe de Domínio](https://github.com/brunasg93/FBI/wiki/Diagrama-de-Classe-de-Dom%C3%ADnio)
 
 
 
