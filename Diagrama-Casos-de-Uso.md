@@ -1,2 +1,2 @@
 
-![casosdeuso-star](https://user-images.githubusercontent.com/69943471/98688226-604a5100-2349-11eb-96fc-66e3576110f9.jpg)
+![casosdeuso](https://user-images.githubusercontent.com/69943471/99673022-fe799d80-2a52-11eb-8a6e-8bda9dfbc842.jpeg)
