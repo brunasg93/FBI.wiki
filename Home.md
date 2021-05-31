@@ -18,5 +18,7 @@ Muitas pessoas não vão trabalhar de carro por conta dos estacionamentos caros 
 
 [Diagrama de Classe de Domínio](https://github.com/brunasg93/FBI/wiki/Diagrama-de-Classe-de-Dom%C3%ADnio)
 
+[Diagrama de Componente](https://github.com/brunasg93/FBI/wiki/Diagrama-de-Componentes)
+
 
 
